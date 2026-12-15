@@ -3,7 +3,7 @@
 
 POSTS = [
 dict(
-slug="remote-office-staff-cost-vs-local-hire",
+slug="remote-office-staff-cost-vs-local-hire", videos=["G1"],
 title="What a remote office team member actually costs compared to a local hire",
 description="A plain breakdown of what a U.S. small business pays for a local office hire versus a full-time remote team member from the Philippines, Latin America, or Africa through Hybryd.",
 date="2026-10-21",
@@ -45,7 +45,7 @@ faq=[
 ]),
 
 dict(
-slug="onboarding-a-remote-international-team-member-first-30-days",
+slug="onboarding-a-remote-international-team-member-first-30-days", videos=["G2", "G3"],
 title="How to onboard a remote international team member in the first 30 days",
 description="A week-by-week onboarding plan for small businesses bringing on a full-time remote team member from abroad, based on what works for Hybryd partners.",
 date="2026-10-21",

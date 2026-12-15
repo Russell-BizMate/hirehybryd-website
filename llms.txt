@@ -1,28 +1,65 @@
 # Hybryd
 
-> Hybryd is an international remote staffing agency based in Provo, Utah that connects U.S. small businesses with vetted, full-time professionals from the Philippines, Mexico, Nigeria, and other countries across Latin America, Africa, and Asia, for office operations, customer support, and administrative roles. Hybryd recruits, vets, and matches candidates, handles HR and payroll, and invests in ongoing development and community so team members stay long term.
+> Hybryd (hirehybryd.com) is an international remote staffing agency founded in 2023 by Russell Mathias. It connects U.S. small businesses with vetted, full-time professionals based in the Philippines, Mexico, Nigeria, and across Latin America, Africa, and Asia for office operations, customer support, bookkeeping, dispatch, and administrative roles. Pricing is $13 an hour flat for a full-time 40-hour week ($520 a week, about $2,250 a month), which includes recruiting, vetting, employer-of-record duties, international payroll, HR, and ongoing coaching. Hybryd places full-time team members only, who work the client's U.S. business hours in English. Sister company Denterra (hiredenterra.com) does the same for dental practices.
 
-Founded in 2023 by Russell Mathias. Website: https://www.hirehybryd.com
-
-## What Hybryd does
-
-- International talent pool: team members are based in the Philippines, Nigeria, Mexico, and other countries in South America, Africa, and Asia. All work in English on U.S. business hours.
-
-- Places full-time remote team members (not part-time or project-based) who work the same hours as the client's in-person staff.
-- Roles: office manager, customer support representative, social media team member, marketing coordinator, logistics coordinator, accounts receivable/payable clerk, operations support, route manager.
-- Industries served: construction, dental, professional services, SaaS, home services (plumbing, HVAC), real estate, cleaning companies, pest control.
-- Process: Aligning (consult with a dedicated talent manager), Scouting (vetting and recommendation), Connecting (three-way interview), Thriving (ongoing mentorship, community, and continuing education).
-- Clients typically scale their office team at roughly half the cost of a local hire while Hybryd manages international employment, HR, and payroll.
+## Key facts
+- Founded: 2023, Utah, by Russell Mathias (Founder and CEO)
+- Pricing: $13/hour flat, full time only, everything included, no setup fee
+- Countries: Philippines, Nigeria, Kenya, Mexico, Colombia, Brazil, and others across Latin America, Africa, and Asia
+- Model: Hybryd is the employer of record; a dedicated talent manager runs weekly check-ins and goal setting after placement
+- Clients include Precision Garage Works, Hood Hero, The Roofing Company, HAVN Roofing, Five Guys Roofing, Mount Vista Dental, Open Door Family Dentistry, Rent Kit, Sign Value, VATS Consulting, Metal Supermarkets Phoenix, Ecoguard Pest Control, Dream Vacations, PSR Events
+- Proud BYU-Pathway employer
 
 ## Pages
+- [Home](https://www.hirehybryd.com/)
+- [For businesses](https://www.hirehybryd.com/partners): roles, industries, the Hybryd difference, local-vs-Hybryd cost comparison
+- [Pricing](https://www.hirehybryd.com/pricing): $13/hr flat, what is included, comparison table, FAQ
+- [Client stories](https://www.hirehybryd.com/stories): nine business owners on video
+- [For professionals](https://www.hirehybryd.com/professionals): apply for a full-time remote career with a U.S. company
+- [Our story](https://www.hirehybryd.com/our-story): why Hybryd exists, the two Y's, the goal of 3,000 careers
 
-- [Home](https://www.hirehybryd.com/): overview, how it works, client testimonials, FAQ
-- [Partners](https://www.hirehybryd.com/partners): for businesses hiring; roles and industries
-- [Professionals](https://www.hirehybryd.com/professionals): for candidates seeking remote careers with U.S. companies
-- [Our Story](https://www.hirehybryd.com/our-story): founding, goal of backing 3,000 careers, meaning of the name
+## Industries
+- [Home services](https://www.hirehybryd.com/industries/home-services): Full-time remote dispatchers, CSRs, schedulers, and bookkeepers for plumbing, HVAC, electrical, garage door, and landscaping companies. $13/hr flat, HR and payroll included.
+- [Roofing and construction](https://www.hirehybryd.com/industries/roofing-construction): Full-time remote estimators' assistants, permit coordinators, AR/AP clerks, and customer coordinators for roofing and construction companies. $13/hr flat, HR and payroll included.
+- [Dental offices](https://www.hirehybryd.com/industries/dental): Full-time remote dental front desk, insurance verification, recall scheduling, and patient follow-up team members who work your office hours. $13/hr flat, HR and payroll included.
+- [Software and SaaS](https://www.hirehybryd.com/industries/software-saas): Full-time remote customer support, onboarding, QA, and internal ops team members for software companies. $13/hr flat, HR and payroll included.
+- [Professional services](https://www.hirehybryd.com/industries/professional-services): Full-time remote office managers, admins, bookkeepers, and client intake coordinators for consulting, accounting, insurance, signage, and other professional services firms. $13/hr flat.
+- [Pest control](https://www.hirehybryd.com/industries/pest-control): Full-time remote customer support reps, route managers, and office coordinators for pest control companies. $13/hr flat, HR and payroll included.
+- [Real estate](https://www.hirehybryd.com/industries/real-estate): Full-time remote transaction coordinators, listing admins, and lead follow-up team members for real estate brokerages and property managers. $13/hr flat.
+- [Cleaning companies](https://www.hirehybryd.com/industries/cleaning): Full-time remote schedulers, quoting and customer coordinators, and office managers for residential and commercial cleaning companies. $13/hr flat, HR and payroll included.
+
+## Talent by country
+- [Philippines](https://www.hirehybryd.com/talent/philippines): Full-time Filipino office, customer support, and admin professionals for U.S. small businesses, working your hours. $13/hr flat, employer of record and payroll handled by Hybryd.
+- [Nigeria](https://www.hirehybryd.com/talent/nigeria): Full-time Nigerian office, customer support, and operations professionals for U.S. small businesses, working your hours. $13/hr flat, employer of record and payroll handled by Hybryd.
+- [Kenya](https://www.hirehybryd.com/talent/kenya): Full-time Kenyan office managers, customer support reps, and admin professionals for U.S. small businesses, working your hours. $13/hr flat, employer of record and payroll handled by Hybryd.
+- [Mexico](https://www.hirehybryd.com/talent/mexico): Full-time bilingual Mexican customer support, dispatch, and admin professionals for U.S. small businesses, in your time zone. $13/hr flat, employer of record and payroll handled by Hybryd.
+- [Latin America](https://www.hirehybryd.com/talent/latin-america): Full-time bilingual professionals from Colombia, Brazil, Argentina, and across Latin America for U.S. small businesses, in or near your time zone. $13/hr flat, employer of record and payroll handled by Hybryd.
+
+## Blog
+- [What a remote office team member actually costs compared to a local hire](https://www.hirehybryd.com/blog/remote-office-staff-cost-vs-local-hire): A plain breakdown of what a U.S. small business pays for a local office hire versus a full-time remote team member from the Philippines, Latin America, or Africa through Hybryd.
+- [How to onboard a remote international team member in the first 30 days](https://www.hirehybryd.com/blog/onboarding-a-remote-international-team-member-first-30-days): A week-by-week onboarding plan for small businesses bringing on a full-time remote team member from abroad, based on what works for Hybryd partners.
+- [Remote staffing for home services: which roles to hire first](https://www.hirehybryd.com/blog/remote-staffing-for-home-services-plumbing-hvac-pest-control-roofing): For plumbing, HVAC, pest control, roofing, and cleaning companies: the office roles that work best remote, in the order most owners should fill them.
+- [Why remote hires leave, and what retention actually takes](https://www.hirehybryd.com/blog/why-remote-hires-leave-and-what-retention-actually-takes): The real reasons remote international team members quit, and the specific things Hybryd and its partners do to keep people for years instead of months.
+- [Hiring remote staff from the Philippines, Latin America, and Africa: what to know](https://www.hirehybryd.com/blog/hiring-remote-staff-from-philippines-latin-america-africa-what-to-know): Time zones, English, culture, payroll, and legal basics for U.S. small businesses hiring full-time remote team members from the Philippines, Mexico, Nigeria, and other countries.
+- [What a remote office manager actually does for a small business](https://www.hirehybryd.com/blog/what-a-remote-office-manager-does): A realistic job description for a full-time remote office manager at a U.S. small business, what to hand off first, and what to expect in the first 90 days.
+
+## FAQ
+- Q: What time zones and work schedules do Hybryd teammates follow? A: All Hybryd teammates work within the same time zone and schedule as your in-person hires, ensuring seamless integration into your team.
+- Q: Can I hire a Hybryd teammate just for projects or part-time work? A: At Hybryd, we prioritize full-time placements to align with our vision of empowering industrious people and building teams capable of delivering exceptional results. Project-based or part-time placements often lead to less favorable experiences for both the individual and the business.
+- Q: Does Hybryd handle in-person hiring? A: Hybryd specializes in remote international teammates. Our professionals are based in the Philippines, Mexico, Nigeria, and across Latin America, Africa, and Asia, and work your business hours as full-time members of your team.
+- Q: How much does a Hybryd team member cost? A: $13 an hour, flat, for a full-time 40-hour week. That is $520 a week or about $2,250 a month, and it includes recruiting, vetting, employer-of-record duties, international payroll, HR, and ongoing support. There is no separate payroll tax, benefits, or equipment line.
+- Q: Will my customers notice an accent? A: Every Hybryd team member is a fluent English speaker who passes a live interview with your team before placement. Our partners report that very few customers notice, and fewer still mind.
+- Q: Why not hire overseas on my own? A: You can, but you take on foreign employment law, payroll, contracts, time-zone management, and replacement risk alone. Hybryd is the employer of record, so you get the team member without the legal, payroll, and HR details.
+- Q: Why a person and not AI? A: AI handles the repeatable parts. A Hybryd team member answers the phone, makes judgment calls, builds relationships with your customers, and learns your business. Most of our partners use both.
+- Q: How can I know if working with Hybryd is a good fit for my business? A: If you're considering Hybryd but are unsure if it's the right fit, schedule an alignment meeting with us. We'll answer your questions and provide feedback on whether it's a good match and the right timing for your company.
+- Q: Is there a setup fee or long contract? A: No setup fee. We walk through pricing and terms on the first call so there are no surprises, and you see the flat rate before you commit to anything.
+- Q: Does the $13 an hour include payroll taxes and benefits? A: Yes. Hybryd is the employer of record. The rate covers the team member's full-time wage, our recruiting and vetting, international payroll, HR, and the ongoing support and development we provide. There is no separate payroll tax, benefits, or equipment line.
+- Q: What does a comparable local hire cost? A: Take the local wage and add 20 to 30 percent for employer taxes, insurance, and benefits, then equipment, software, and workspace. For an office manager or customer support rep in most U.S. markets that lands between $4,000 and $5,500 a month before turnover costs, which is why most partners find Hybryd is about half.
+- Q: Do I pay the team member directly? A: No. You pay Hybryd one flat rate. We pay the team member a strong wage for their market and handle everything else.
+- Q: What if the match does not work out? A: Your talent manager finds a replacement. Retention is the whole model, so we stay involved after placement with weekly check-ins and goal setting rather than disappearing once the contract is signed.
+- Q: Can I hire part time or for a project? A: No. Hybryd places full-time team members only. Part-time and project work leads to worse outcomes for the business and the professional.
 
 ## Contact
-
 - Book a call: https://api.leadconnectorhq.com/widget/booking/mN3F1LEz2Q5n6eoMMfK2
 - Email: team@hirehybryd.com
 - LinkedIn: https://www.linkedin.com/company/hire-hybryd/
