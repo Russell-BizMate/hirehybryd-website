@@ -106,7 +106,8 @@ p{margin:0}
 .vslot details{padding:0 20px 16px;font-size:14px;color:var(--muted)}.vslot summary{cursor:pointer;color:var(--purple)}
 .dark .vslot,.on-teal .vslot{border:0;color:var(--ink)}.dark .vslot .cap span,.on-teal .vslot .cap span{color:var(--muted)}
 .vslot.mini.quote-mode{padding:16px 18px 14px;gap:10px}.vslot.mini.quote-mode blockquote{font-size:15px;line-height:1.5}.vslot.mini .qm{width:20px;height:16px}.vslot.mini .cap b{font-size:14px}.vslot.mini .cap span{font-size:13px}
-.ywrap-outer{width:100%;overflow:hidden;display:flex;justify-content:center}
+.ymorph-outer{width:100%;display:flex;justify-content:center}.ymorph{max-width:100%;height:auto;overflow:visible}.ystatic{display:none}
+@media (prefers-reduced-motion:reduce){.ymorph{display:none}.ystatic{display:block}}
 /* faq */
 .faq{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px 28px}
 .faq details{padding:18px 0;border-bottom:1px solid var(--line)}.faq details:last-child{border-bottom:0}
